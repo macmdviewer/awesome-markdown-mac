@@ -74,6 +74,7 @@ Preview `.md` files by pressing Space in Finder.
 
 - [Mermaid](https://mermaid.js.org) — Text-to-diagram tool. Flowcharts, sequence diagrams, Gantt charts.
 - [Mermaid Live Editor](https://mermaid.live) — Browser editor for Mermaid diagrams.
+- [Mernyx](https://mernyx.com) — Native macOS Mermaid editor; drag nodes on the canvas and the Mermaid source updates with it.
 - [MacMD Viewer](https://macmdviewer.com) — Renders Mermaid diagrams inline inside `.md` files, including in Quick Look.
 - [kroki](https://kroki.io) — Unified API for 20+ diagram types.
 
