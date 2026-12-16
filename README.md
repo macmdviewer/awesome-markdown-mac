@@ -30,6 +30,7 @@ Apps focused on **reading and rendering** Markdown rather than writing it.
 
 | App | Price | Last updated | Notes |
 |-----|-------|--------------|-------|
+| [EazyReader](https://eazyreader.ai) | Free | — | Free Markdown reader for Mac and PC that opens .md files in a calm reading view, with Reading Rooms to group plans, notes and specs. |
 | [Kite](https://www.kitemarkdown.com) | $14.99 | — | Quick Look previews for `.md` plus an editor. Direct download, not on the App Store. |
 | [MacMD Viewer](https://macmdviewer.com) | $19.99 | 2026-08-01 | Native SwiftUI viewer. Live reload, Mermaid diagrams, Quick Look extension, 12 document themes. |
 | [Marked 2](https://marked2app.com) | $13.99 | 2025-03-11 | Mature previewer with custom styles and export options. Pairs with an external editor. |
