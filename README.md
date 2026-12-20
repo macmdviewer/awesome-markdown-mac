@@ -69,6 +69,7 @@ Preview `.md` files by pressing Space in Finder.
 - [grip](https://github.com/joeyespo/grip) — Preview GitHub-flavored Markdown locally in a browser.
 - [pandoc](https://pandoc.org) — Universal document converter. Markdown to almost anything.
 - [markdownlint-cli](https://github.com/igorshubovych/markdownlint-cli) — Lint your Markdown files.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Mermaid & Diagrams
 
